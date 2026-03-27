@@ -7,15 +7,14 @@ site_description: This is a site dedicated to LNL3D 3D printers. Here you can fi
 theme:
   palette:
     scheme: default
-    primary: teal
-    accent: blue
+    primary: custom
+    accent: custom
   name: material
   logo: assets/LNL.png
-  features: 
+  font: false
+  features:
     - navigation.instant
     - navigation.tracking
-#  - navigation.tabs
- #   - navigation.tabs.sticky
     - navigation.sections
     - navigation.expand
     - navigation.indexes
