@@ -366,6 +366,163 @@
   box-shadow: 0 8px 32px rgba(0,0,0,0.5);
 }
 
+/* ============================================
+   Home Page Styles
+   ============================================ */
+
+/* --- Hero Section --- */
+.home-hero {
+  text-align: center;
+  padding: 2.5rem 1rem 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.home-hero h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.home-hero p {
+  font-size: 1.1rem;
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+}
+
+.home-hero .hero-cta {
+  display: inline-block;
+  padding: 0.65rem 1.75rem;
+  background: var(--md-primary-fg-color);
+  color: white !important;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.home-hero .hero-cta:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+/* --- Card Grid --- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin: 2rem 0;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.2s, transform 0.15s, border-color 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+  border-color: var(--md-primary-fg-color);
+}
+
+.card-icon {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+  line-height: 1;
+}
+
+.card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.05rem;
+  color: #1f2937;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #6b7280;
+  line-height: 1.5;
+  flex-grow: 1;
+}
+
+/* --- Printer Lineup Grid --- */
+.printer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.printer-card {
+  text-align: center;
+  padding: 1.25rem 1rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  transition: box-shadow 0.2s, transform 0.15s;
+}
+
+.printer-card:hover {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transform: translateY(-1px);
+}
+
+.printer-card h4 {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+  color: #1f2937;
+}
+
+.printer-card p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #6b7280;
+}
+
+/* --- Support Banner --- */
+.support-banner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+  margin-top: 2.5rem;
+  background: var(--md-primary-fg-color);
+  border-radius: 8px;
+  color: white;
+  text-align: center;
+}
+
+.support-banner a {
+  color: white;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.support-banner p {
+  margin: 0;
+}
+
+/* --- Section Header --- */
+.section-header {
+  margin: 2.5rem 0 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--md-primary-fg-color);
+  font-size: 1.3rem;
+  color: #1f2937;
+}
+
 /* --- Print Styles --- */
 @media print {
   .guide-step {
