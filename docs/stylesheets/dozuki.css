@@ -1,0 +1,389 @@
+/* ============================================
+   Dozuki/iFixit-Style Step-by-Step Guide Layout
+   Based on actual iFixit guide CSS analysis
+   ============================================ */
+
+/* --- Guide Header --- */
+.guide-header {
+  border-bottom: 1px solid #d1d5db;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+
+.guide-header h1 {
+  font-size: 1.875rem;
+  font-weight: 510;
+  line-height: 1.33;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.guide-meta {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  color: #6b7280;
+  font-size: 0.85rem;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.5rem;
+}
+
+.guide-meta span {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+/* --- Difficulty Badge --- */
+.difficulty {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border-radius: 3px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: white;
+}
+
+.difficulty.easy { background: #4caf50; }
+.difficulty.moderate { background: #ff9800; }
+.difficulty.difficult { background: #f44336; }
+
+/* --- Parts & Tools Box --- */
+.guide-requirements {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+  padding: 1.5rem;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+@media (max-width: 768px) {
+  .guide-requirements {
+    grid-template-columns: 1fr;
+  }
+}
+
+.guide-requirements h3 {
+  margin-top: 0;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: #374151;
+  border-bottom: 2px solid var(--md-primary-fg-color);
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.guide-requirements ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.guide-requirements li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.guide-requirements li:last-child {
+  border-bottom: none;
+}
+
+/* --- Step Container (iFixit: 50/50 flex layout) --- */
+.guide-step {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1.75rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.guide-step > .step-images {
+  flex: 1 1 50%;
+  max-width: 593px;
+}
+
+.guide-step > .step-text {
+  flex: 1 1 50%;
+  max-width: 600px;
+}
+
+@media (max-width: 768px) {
+  .guide-step {
+    flex-direction: column;
+  }
+
+  .guide-step > .step-images {
+    flex: 0 0 auto;
+    max-width: 100%;
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+
+  .guide-step > .step-text {
+    max-width: 100%;
+  }
+}
+
+/* --- Step Title & Number --- */
+.step-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+.step-text h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.15rem;
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  background: var(--md-primary-fg-color);
+  color: white;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+/* --- Step Image Area (Left Side, iFixit: 4:3 ratio) --- */
+.step-images {
+  position: relative;
+  width: 100%;
+}
+
+.step-images .main-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+  display: block;
+}
+
+.step-images .main-image:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* --- Thumbnail Strip (iFixit: above text, in right column) ---
+     Note: In MkDocs we keep thumbnails below the main image since
+     the image and thumbnails are in the same column (left).
+     This mirrors Dozuki's mobile layout. --- */
+.step-thumbnails {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.step-thumbnails img {
+  width: 72px;
+  height: 54px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  opacity: 0.7;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.15);
+  transition: opacity 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.step-thumbnails img:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.step-thumbnails img.active {
+  opacity: 1;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  border-color: var(--md-primary-fg-color);
+}
+
+/* --- Step Text Area (Right Side) --- */
+.step-text {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #212426;
+}
+
+.step-text ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.step-text > ul {
+  padding-left: 0;
+}
+
+.step-text li {
+  position: relative;
+  padding-left: 26px;
+  margin-bottom: 1rem;
+  line-height: 1.375;
+  max-width: 55ch;
+}
+
+/* Default bullet (black dot like iFixit) */
+.step-text li::before {
+  content: '';
+  position: absolute;
+  left: 3px;
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #212426;
+}
+
+/* Hide default bullets when using colored markers */
+.step-text li:has(.marker)::before {
+  display: none;
+}
+
+/* --- Colored Bullet Markers (iFixit style) --- */
+.marker {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+}
+
+.marker.red { background: #c0392b; }
+.marker.orange { background: #e67e22; }
+.marker.yellow { background: #f1c40f; }
+.marker.green { background: #27ae60; }
+.marker.blue { background: #2980b9; }
+.marker.light-blue { background: #00bcd4; }
+.marker.violet { background: #9b59b6; }
+.marker.black { background: #212426; }
+
+/* --- Warning/Info/Danger Callouts Inside Steps --- */
+.step-callout {
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  margin: 1rem 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  align-items: flex-start;
+  max-width: 55ch;
+}
+
+.step-callout.warning {
+  background: #fff3cd;
+  border-left: 4px solid #ff9800;
+  color: #664d03;
+}
+
+.step-callout.info {
+  background: #e8f4fd;
+  border-left: 4px solid #0288d1;
+  color: #0c5460;
+}
+
+.step-callout.danger {
+  background: #f8d7da;
+  border-left: 4px solid #c62828;
+  color: #721c24;
+}
+
+.step-callout-icon {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+/* --- Guide Conclusion Footer --- */
+.guide-conclusion {
+  padding: 2.5rem 0 1.5rem;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.guide-conclusion h2 {
+  color: var(--md-primary-fg-color);
+  font-size: 1.5rem;
+}
+
+.guide-conclusion p {
+  color: #6b7280;
+}
+
+/* --- Lightbox Overlay (simple fullscreen image view) --- */
+.lightbox-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.85);
+  z-index: 9999;
+  cursor: zoom-out;
+  justify-content: center;
+  align-items: center;
+}
+
+.lightbox-overlay.active {
+  display: flex;
+}
+
+.lightbox-overlay img {
+  max-width: 90vw;
+  max-height: 90vh;
+  border-radius: 4px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+}
+
+/* --- Print Styles --- */
+@media print {
+  .guide-step {
+    flex-wrap: wrap;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .guide-step > .step-images {
+    flex: 0 0 45%;
+    max-width: 45%;
+  }
+
+  .step-thumbnails {
+    display: none;
+  }
+
+  .step-callout {
+    border: 1px solid #ccc;
+  }
+}

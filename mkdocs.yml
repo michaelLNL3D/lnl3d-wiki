@@ -22,14 +22,20 @@ theme:
   icon:
     repo: fontawesome/brands/github
 
-extra: 
+extra:
     homepage: https://lnl3d.com
+extra_css:
+  - stylesheets/dozuki.css
 
 
 #navigation
 
 nav:
-  - index.md 
+  - index.md
+  - Getting Started:
+    - Your First Print: getting-started/first-print.md
+  - Maintenance:
+    - Nozzle Replacement: maintenance/nozzle-replacement.md
   - Tenlog Specifications: TenlogSpecifications.md
   - updatingsoftware.md
   - Vulcan Firmware Guide:
@@ -37,6 +43,7 @@ nav:
   - about.md
 
 plugins:
+  - macros
   - mkdocs-video
   - search
     
@@ -60,8 +67,8 @@ markdown_extensions:
   - pymdownx.tabbed:
       alternate_style: true 
   - pymdownx.emoji:
-      emoji_index: !!python/name:materialx.emoji.twemoji
-      emoji_generator: !!python/name:materialx.emoji.to_svg
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
