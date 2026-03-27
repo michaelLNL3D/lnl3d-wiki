@@ -23,7 +23,7 @@ hide:
 ) }}
 
 {{ step(1, "Heat the Nozzle",
-    images=["../assets/mechanical.png", "../assets/optical.png"],
+    images=["assets/mechanical.png", "assets/optical.png"],
     bullets=[
         "Navigate to the LCD menu: <strong>Settings</strong> → <strong>Temperature</strong>",
         "Set the nozzle temperature to <strong>240°C</strong> — this softens filament residue in the threads",
@@ -33,7 +33,7 @@ hide:
 ) }}
 
 {{ step(2, "Stabilize the Heater Block",
-    images=["../assets/2209.png", "../assets/4988.png"],
+    images=["assets/2209.png", "assets/4988.png"],
     bullets=[
         "With the <strong>6mm wrench</strong>, gently grip the heater block to prevent it from rotating",
         "Hold firmly but do not over-tighten — the heater block is aluminum and can deform",
@@ -42,7 +42,7 @@ hide:
 ) }}
 
 {{ step(3, "Remove the Old Nozzle",
-    images=["../assets/DWN.png", "../assets/TJC.png"],
+    images=["assets/DWN.png", "assets/TJC.png"],
     bullets=[
         "Using the <strong>7mm wrench</strong>, turn the nozzle <strong>counter-clockwise</strong> to loosen",
         ("red", "If the nozzle won't budge, do NOT force it — ensure the hotend is fully at temperature (240°C)"),
@@ -53,7 +53,7 @@ hide:
 ) }}
 
 {{ step(4, "Install the New Nozzle",
-    images=["../assets/TJC.png", "../assets/mechanical.png"],
+    images=["assets/TJC.png", "assets/mechanical.png"],
     bullets=[
         "Thread the new nozzle in <strong>by hand</strong> first (clockwise) to avoid cross-threading",
         "Once finger-tight, use the <strong>7mm wrench</strong> to tighten approximately <strong>1/4 turn past finger-tight</strong>",
@@ -63,7 +63,7 @@ hide:
 ) }}
 
 {{ step(5, "Verify the Installation",
-    images=["../assets/xloader.png"],
+    images=["assets/xloader.png"],
     bullets=[
         "From the LCD menu, extrude <strong>50mm of filament</strong> manually to verify flow",
         ("green", "<strong>Good:</strong> Filament flows smoothly straight down from the nozzle"),

@@ -121,17 +121,26 @@ def define_env(env):
         bullets = bullets or []
         step_id = f"step{number}"
 
+        # Resolve image paths: paths not starting with http or /
+        # are treated as relative to docs/ root and prefixed with /
+        # This works for both local dev (mkdocs serve) and production
+        def resolve_img(path):
+            if path.startswith(('http://', 'https://', '/')):
+                return path
+            return '/' + path
+
         # --- Image column ---
         img_html = '<div class="step-images">\n'
         if images:
-            main_img = images[0]
-            img_html += f'  <img class="main-image" id="{step_id}-main" src="{main_img}" alt="Step {number}: {title}" onclick="openLightbox(this)">\n'
+            main_src = resolve_img(images[0])
+            img_html += f'  <img class="main-image" id="{step_id}-main" src="{main_src}" alt="Step {number}: {title}" onclick="openLightbox(this)">\n'
 
             if len(images) > 1:
                 img_html += '  <div class="step-thumbnails">\n'
                 for i, img in enumerate(images):
+                    src = resolve_img(img)
                     active = ' class="active"' if i == 0 else ''
-                    img_html += f'    <img src="{img}"{active} onclick="swapImage(\'{step_id}-main\', this)" alt="Step {number} image {i+1}">\n'
+                    img_html += f'    <img src="{src}"{active} onclick="swapImage(\'{step_id}-main\', this)" alt="Step {number} image {i+1}">\n'
                 img_html += '  </div>\n'
         img_html += '</div>'
 
