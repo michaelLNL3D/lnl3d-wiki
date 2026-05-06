@@ -53,7 +53,7 @@ Firmware is seperated by four parameters:
     !!! info inline end
         * The bed cabling coming from the base of the printer will be attached by a metallic coupler.
 
-    ![TJC](assets/optical.png){ align=left, width="400" }
+    ![TJC](assets/hardware/optical.png){ align=left, width="400" }
 
 
 
@@ -64,7 +64,7 @@ Firmware is seperated by four parameters:
     !!! info inline end
         * The bed cabling coming from the base of the printer will just be a wire loom.
 
-    ![Mechanical](assets/mechanical.png){ align=left, width="400" }
+    ![Mechanical](assets/hardware/mechanical.png){ align=left, width="400" }
 
 ### LCD Type ###
 
@@ -79,7 +79,7 @@ Firmware is seperated by four parameters:
         * Back of the LCD will have a blue circuit boardhello 
 
 
-    ![TJC](assets/TJC.png){ align=left, width="400" }
+    ![TJC](assets/hardware/TJC.png){ align=left, width="400" }
 
 
 
@@ -91,7 +91,7 @@ Firmware is seperated by four parameters:
         * UI version will begin with 1.3
         * Back of the LCD will have a green circuit board  
 
-    ![DWN](assets/DWN.png){ align=left, width="400" }
+    ![DWN](assets/hardware/DWN.png){ align=left, width="400" }
 
 
 ### Y Axis Sensor Type ###
@@ -104,7 +104,7 @@ Firmware is seperated by four parameters:
     !!! info inline end
         * The switch will be an optical sensor with no moving parts
 
-    ![TJC](assets/optical.png){ align=left, width="400" }
+    ![TJC](assets/hardware/optical.png){ align=left, width="400" }
 
 
 
@@ -115,7 +115,7 @@ Firmware is seperated by four parameters:
     !!! info inline end
         * The switch at the back of the bed will have a physical click
 
-    ![Mechanical](assets/mechanical.png){ align=left, width="400" }
+    ![Mechanical](assets/hardware/mechanical.png){ align=left, width="400" }
 
 
 ### Stepper Driver Type ###
@@ -128,7 +128,7 @@ Firmware is seperated by four parameters:
     !!! info inline end
         * Comes with a blue heatsink.
 
-    ![2209 Driver](assets/2209.png){ align=left, width="400" }
+    ![2209 Driver](assets/hardware/2209.png){ align=left, width="400" }
 
 
 === "4988"
@@ -136,7 +136,7 @@ Firmware is seperated by four parameters:
     !!! info inline end
         * Usually comes with a silver heatsink. 
 
-    ![4988 Driver](assets/4988.png){ align=left, width="400"}
+    ![4988 Driver](assets/hardware/4988.png){ align=left, width="400"}
 
 ___
 
@@ -150,7 +150,7 @@ ___
 
     !!! info inline
         Your parameters should have all of the same values as the image shown. (The only things that will change is your hex file at the top and the COM-port). Click the dropdown menu to view your COM-ports.
-    ![xloader](assets/xloader.png){ align=right, width="300" }
+    ![xloader](assets/hardware/xloader.png){ align=right, width="300" }
 
 5. Once all parameters are set, click upload...
 

@@ -1,11 +1,10 @@
 ---
 hide:
-  - navigation
   - toc
 ---
 
 <div class="home-hero">
-  <img src="assets/LNL.png" alt="LNL3D Logo" style="max-width: 160px; margin-bottom: 1.25rem;">
+  <img src="assets/shared/LNL.png" alt="LNL3D Logo" style="max-width: 160px; margin-bottom: 1.25rem;">
   <h1>LNL3D Official Wiki</h1>
   <p class="hero-subtitle">Everything you need to set up, operate, maintain, and troubleshoot your LNL3D dual-extruder 3D printer.</p>
   <a href="getting-started/first-print/" class="hero-cta">
@@ -42,21 +41,23 @@ hide:
   <p>Step-by-step visual guides for nozzle swaps, belt tensioning, hotend replacement, and more.</p>
 </a>
 
-<a href="troubleshooting/print-quality/" class="card">
+<div class="card card-coming-soon">
   <div class="card-icon icon-trouble">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
   </div>
   <h3>Troubleshooting</h3>
   <p>Fix print quality issues, thermal errors, extruder jams, motor problems, and connectivity.</p>
-</a>
+  <span class="coming-soon-badge">Coming Soon</span>
+</div>
 
-<a href="idex/dual-color/" class="card">
+<div class="card card-coming-soon">
   <div class="card-icon icon-idex">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6"/><path d="M23 11h-6"/></svg>
   </div>
   <h3>IDEX Dual Extrusion</h3>
   <p>Dual-color printing, duplication mode, mirror mode — get the most from your dual extruders.</p>
-</a>
+  <span class="coming-soon-badge">Coming Soon</span>
+</div>
 
 <a href="TenlogSpecifications/" class="card">
   <div class="card-icon icon-ref">

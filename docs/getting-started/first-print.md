@@ -164,10 +164,9 @@ Once the print completes:
 
 Now that you've completed your first print, explore these guides to get more out of your printer:
 
-- **[Loading & Changing Filament](loading-filament.md)** — Swap materials or colors
-- **[IDEX: Dual Color Printing](../idex/dual-color.md)** — Print with both extruders
 - **[Vulcan Firmware Features](../firmware/index.md)** — Mesh leveling, PID tuning, and more
-- **[Print Quality Troubleshooting](../troubleshooting/print-quality.md)** — Fix common issues
+- **[Nozzle Replacement](../maintenance/nozzle-replacement.md)** — Step-by-step nozzle swap guide
+- **[Updating Firmware](../updatingsoftware.md)** — Flash new firmware to your printer
 
 ---
 

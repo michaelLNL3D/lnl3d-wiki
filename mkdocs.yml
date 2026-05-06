@@ -10,7 +10,7 @@ theme:
     primary: custom
     accent: custom
   name: material
-  logo: assets/LNL.png
+  logo: assets/shared/LNL.png
   font: false
   features:
     - navigation.instant
@@ -21,10 +21,14 @@ theme:
   icon:
     repo: fontawesome/brands/github
 
+copyright: "&copy; 2024–2026 LNL Solution &nbsp;|&nbsp; San Marcos, CA &nbsp;|&nbsp; <a href='mailto:support@lnl3d.com' style='color:inherit'>support@lnl3d.com</a> &nbsp;|&nbsp; <a href='https://www.lnl3d.com' style='color:inherit'>lnl3d.com</a>"
 extra:
     homepage: https://lnl3d.com
+    generator: false
 extra_css:
   - stylesheets/dozuki.css
+extra_javascript:
+  - javascripts/extra.js
 
 
 #navigation
@@ -32,6 +36,7 @@ extra_css:
 nav:
   - index.md
   - Getting Started:
+    - Unboxing & Assembly: getting-started/unboxing.md
     - Your First Print: getting-started/first-print.md
   - Maintenance:
     - Nozzle Replacement: maintenance/nozzle-replacement.md

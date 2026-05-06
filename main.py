@@ -194,7 +194,7 @@ def define_env(env):
 
 <!-- Lightbox overlay -->
 <div class="lightbox-overlay" id="lightbox" onclick="closeLightbox()">
-  <img id="lightbox-img" src="" alt="Enlarged view">
+  <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="Enlarged view">
 </div>
 
 <script>
