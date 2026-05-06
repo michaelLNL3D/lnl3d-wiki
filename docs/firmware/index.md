@@ -61,7 +61,7 @@ Automatic Mesh Bed Leveling is a feature that utilizes a probe located near the 
         1. Begin by navigating to the "leveling menu".
             * The unit should home when entering the leveling menu.
 
-    ![2209 Driver](/assets/hardware/2209.png){ align=left, width="400" }
+    ![2209 Driver](../assets/hardware/2209.png){ align=left, width="400" }
 
 
 === "Step 2."
@@ -69,14 +69,14 @@ Automatic Mesh Bed Leveling is a feature that utilizes a probe located near the 
     !!! info inline end
         * Usually comes with a silver heatsink.
 
-    ![4988 Driver](/assets/hardware/4988.png){ align=left, width="400"}
+    ![4988 Driver](../assets/hardware/4988.png){ align=left, width="400"}
 
 === "Step 3."
 
     !!! info inline end
         * Usually comes with a silver heatsink.
 
-    ![4988 Driver](/assets/hardware/4988.png){ align=left, width="400"}
+    ![4988 Driver](../assets/hardware/4988.png){ align=left, width="400"}
 
 ___
 

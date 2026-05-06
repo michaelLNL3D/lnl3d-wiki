@@ -122,12 +122,16 @@ def define_env(env):
         step_id = f"step{number}"
 
         # Resolve image paths: paths not starting with http or /
-        # are treated as relative to docs/ root and prefixed with /
-        # This works for both local dev (mkdocs serve) and production
+        # are treated as relative to docs/ root and prefixed with the
+        # site base path. Reads site_url from config so project sites
+        # (e.g. /lnl3d-wiki/) work correctly alongside root domain sites.
         def resolve_img(path):
             if path.startswith(('http://', 'https://', '/')):
                 return path
-            return '/' + path
+            from urllib.parse import urlparse
+            site_url = env.conf.get('site_url', '/')
+            base_path = urlparse(site_url).path.rstrip('/')
+            return base_path + '/' + path
 
         # --- Image column ---
         img_html = '<div class="step-images">\n'
