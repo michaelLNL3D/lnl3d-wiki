@@ -193,7 +193,7 @@ def define_env(env):
             html += ' · '.join(link_parts)
             html += '</p>\n'
 
-        html += """<p><em>Need help? Contact us at <a href="mailto:support@lnl3d.com">support@lnl3d.com</a> or call +1 760-566-7858</em></p>
+        html += """<p><em>Need help? Contact us at <a href="mailto:support@lnl3d.com">support@lnl3d.com</a> or call +1 760-474-8727</em></p>
 </div>
 
 <!-- Lightbox overlay -->

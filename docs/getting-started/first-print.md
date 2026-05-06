@@ -174,5 +174,5 @@ Now that you've completed your first print, explore these guides to get more out
     If you run into issues, contact LNL3D support:
 
     - **Email:** support@lnl3d.com
-    - **Phone:** +1 760-566-7858
+    - **Phone:** +1 760-474-8727
     - **Repair Service:** Available at our [San Marcos, CA location](https://www.lnl3d.com)

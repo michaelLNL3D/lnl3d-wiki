@@ -32,7 +32,7 @@ We're here to help — whether you need setup assistance, parts, or repair servi
 | Channel | Details |
 |---------|---------|
 | **Email** | [support@lnl3d.com](mailto:support@lnl3d.com) |
-| **Phone** | [+1 760-566-7858](tel:+17605667858) |
+| **Phone** | [+1 760-474-8727](tel:+17604748727) |
 | **Website** | [lnl3d.com](https://www.lnl3d.com) |
 | **Location** | San Marcos, CA, USA |
 

@@ -103,7 +103,7 @@ hide:
 <div class="support-banner">
   <p class="support-label">Need help? We're here for you.</p>
   <p>📧 <a href="mailto:support@lnl3d.com">support@lnl3d.com</a></p>
-  <p>📞 <a href="tel:+17605667858">+1 760-566-7858</a></p>
+  <p>📞 <a href="tel:+17604748727">+1 760-474-8727</a></p>
   <p>🏠 <a href="https://www.lnl3d.com" target="_blank">lnl3d.com</a></p>
 </div>
 
